@@ -12,7 +12,15 @@ I'm open to remote and contract work in AI and automation.
   <a href="https://github.com/Abdullah-uz007?tab=repositories"><img src="./assets/repos.svg" height="40" alt="Repositories"></a>
 </p>
 
-## <img src="./assets/projects.svg" height="28" alt="" align="absmiddle"> Featured projects
+<p>
+  <a href="#-featured-projects"><img src="./assets/go-projects.svg" alt="Featured projects" height="32"></a>
+  <a href="#-work-experience"><img src="./assets/go-work.svg" alt="Work experience" height="32"></a>
+  <a href="#-open-source"><img src="./assets/go-oss.svg" alt="Open source" height="32"></a>
+  <a href="#-university-lab"><img src="./assets/go-lab.svg" alt="University lab" height="32"></a>
+  <a href="#-tools-i-use"><img src="./assets/go-tools.svg" alt="Tools I use" height="32"></a>
+</p>
+
+## <img src="./assets/projects.svg" height="36" alt="" align="absmiddle"> Featured projects
 
 <a href="https://github.com/Abdullah-uz007/constellation-builder-day"><img width="100%" src="./assets/constellation.svg" alt="Constellation. First place at Supabase Builder Day Peshawar. Built solo in 90 minutes."></a>
 
@@ -28,7 +36,16 @@ Scan a QR code and pick up to three interests. You appear as a star on a live ma
 - [**Nod**](https://github.com/Abdullah-uz007/nod) brings Claude Code and Codex permission requests to a floating card. I can read the command or diff and approve or deny it without switching windows.
 - [**Bijli Guard**](https://github.com/Abdullah-uz007/bijli-guard) lets families in Pakistan text a meter reading and get a warning before they cross 200 units of electricity. It works on a keypad phone.
 
-## <img src="./assets/work.svg" height="28" alt="" align="absmiddle"> Work experience
+<details>
+<summary>More of my work in AI and machine learning</summary>
+
+- [**CodeHive**](https://github.com/Abdullah-uz007/codehive) uses five agents to turn a short brief into a Python project.
+- [**Retrieval-augmented generation**](https://github.com/Abdullah-uz007/emotional-support-ai-rag) pairs FastAPI with ChromaDB to retrieve relevant notes before generating a reply.
+- [**Image segmentation**](https://github.com/Abdullah-uz007/point-supervised-segmentation) uses a U-Net trained with 200 labeled pixels per image. It reached 0.93 mean IoU on synthetic remote sensing images.
+
+</details>
+
+## <img src="./assets/work.svg" height="36" alt="" align="absmiddle"> Work experience
 
 ### <img src="./assets/opatrip.png" height="23" alt="" align="absmiddle"> Opatrip · AI automation engineer
 
@@ -39,7 +56,7 @@ Scan a QR code and pick up to three interests. You appear as a star on a live ma
 
 I worked on **NorthStar**, a sandbox for testing prompts. I fixed a bug that left the candidate card blank when a student profile was incomplete. I also restored the subject shortlist and improved how the sandbox handles missing JSON fields.
 
-## <img src="./assets/oss.svg" height="28" alt="" align="absmiddle"> Open source
+## <img src="./assets/oss.svg" height="36" alt="" align="absmiddle"> Open source
 
 <img src="./assets/elara.png" width="26" alt="" align="absmiddle"> **[Project Elara](https://elaraproject.org/)** · Two merged contributions
 
@@ -49,11 +66,11 @@ I translated the [website into Urdu](https://codeberg.org/elaraproject/website/p
 
 I proposed two tools for CreativeWorkshop for Agents that [extract slides from a recorded talk](https://github.com/imagine-art/CreativeWorkshop-for-Agents/pull/1208) and [turn a table into a project timeline](https://github.com/imagine-art/CreativeWorkshop-for-Agents/pull/1209).
 
-## <img src="./assets/lab.svg" height="28" alt="" align="absmiddle"> University lab
+## <img src="./assets/lab.svg" height="36" alt="" align="absmiddle"> University lab
 
 <img src="./assets/tool-flutter.svg" width="23" alt="" align="absmiddle"> **[RoutineMate](https://github.com/adotak/RoutineMate)** was my Flutter lab project. I added Cloud Firestore sync, weekly progress tracking and reminders for routines, deadlines and focus sessions.
 
-## <img src="./assets/tools.svg" height="28" alt="" align="absmiddle"> Tools I use
+## <img src="./assets/tools.svg" height="36" alt="" align="absmiddle"> Tools I use
 
 <p>
   <a href="https://www.python.org/"><img src="./assets/tool-python.svg" alt="Python" title="Python" width="46"></a>
@@ -70,16 +87,7 @@ I proposed two tools for CreativeWorkshop for Agents that [extract slides from a
   <a href="https://www.docker.com/"><img src="./assets/tool-docker.svg" alt="Docker" title="Docker" width="46"></a>
 </p>
 
-<details>
-<summary>More of my work in AI and machine learning</summary>
-
-- [**CodeHive**](https://github.com/Abdullah-uz007/codehive) uses five agents to turn a short brief into a Python project.
-- [**Retrieval-augmented generation**](https://github.com/Abdullah-uz007/emotional-support-ai-rag) pairs FastAPI with ChromaDB to retrieve relevant notes before generating a reply.
-- [**Image segmentation**](https://github.com/Abdullah-uz007/point-supervised-segmentation) uses a U-Net trained with 200 labeled pixels per image. It reached 0.93 mean IoU on synthetic remote sensing images.
-
 I also work with SQL, LangGraph, scikit-learn, TensorFlow and Power BI.
-
-</details>
 
 ---
 
