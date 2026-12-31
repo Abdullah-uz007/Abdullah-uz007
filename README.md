@@ -2,9 +2,9 @@
   <img src="./assets/desk.png" width="100%" alt="Abdullah Uzair, AI automation engineer. A retro computer and a sleeping cat overlook Peshawar at sunset.">
 </p>
 
-I automate invoicing and marketing tasks at **Opatrip** and study computer science at **UET Peshawar** (class of 2028). My projects span AI agents, retrieval-augmented generation (RAG) and n8n workflows.
+I'm an **AI automation engineer** studying computer science at **UET Peshawar**. I build n8n workflows, AI agents and retrieval-augmented generation (RAG) systems. At Opatrip, my workflow cut month-end invoicing from **about 15 days of manual work to 15 minutes of review**.
 
-I'm open to remote and contract work in AI and automation.
+I'm open to remote, freelance and contract roles in AI, machine learning and automation.
 
 <p>
   <a href="https://www.linkedin.com/in/abdullah-846687250/"><img src="./assets/linkedin.svg" height="40" alt="LinkedIn"></a>
@@ -16,7 +16,7 @@ I'm open to remote and contract work in AI and automation.
   <a href="#-featured-projects"><img src="./assets/go-projects.svg" alt="Featured projects" height="32"></a>
   <a href="#-work-experience"><img src="./assets/go-work.svg" alt="Work experience" height="32"></a>
   <a href="#-open-source"><img src="./assets/go-oss.svg" alt="Open source" height="32"></a>
-  <a href="#-university-lab"><img src="./assets/go-lab.svg" alt="University lab" height="32"></a>
+  <a href="#-education"><img src="./assets/go-lab.svg" alt="Education" height="32"></a>
   <a href="#-tools-i-use"><img src="./assets/go-tools.svg" alt="Tools I use" height="32"></a>
 </p>
 
@@ -37,38 +37,70 @@ Scan a QR code and pick up to three interests. You appear as a star on a live ma
 - [**Bijli Guard**](https://github.com/Abdullah-uz007/bijli-guard) lets families in Pakistan text a meter reading and get a warning before they cross 200 units of electricity. It works on a keypad phone.
 
 <details>
-<summary>More of my work in AI and machine learning</summary>
+<summary>More projects in AI, machine learning and data analysis</summary>
 
+**AI agents and retrieval**
+
+- [**Agentic Travel Planner**](https://github.com/Abdullah-uz007/agentic-travel-planner) combines live flight, hotel, weather and attraction data with a budget tool to plan a three-day trip.
+- [**Emotional Support AI**](https://github.com/Abdullah-uz007/emotional-support-ai-rag) is a FastAPI and Streamlit prototype that adjusts how many notes it retrieves from ChromaDB based on the emotion it detects in a message.
 - [**CodeHive**](https://github.com/Abdullah-uz007/codehive) uses five agents to turn a short brief into a Python project.
-- [**Retrieval-augmented generation**](https://github.com/Abdullah-uz007/emotional-support-ai-rag) pairs FastAPI with ChromaDB to retrieve relevant notes before generating a reply.
-- [**Image segmentation**](https://github.com/Abdullah-uz007/point-supervised-segmentation) uses a U-Net trained with 200 labeled pixels per image. It reached 0.93 mean IoU on synthetic remote sensing images.
+
+**Machine learning and analytics**
+
+- [**Higgs boson classification**](https://github.com/Abdullah-uz007/higgs-boson-classification) compared a Keras neural network with XGBoost. The network reached 84.0% accuracy and a ROC AUC of 0.909.
+- [**Earthquake and tsunami classification**](https://github.com/Abdullah-uz007/earthquake-tsunami-detection) used a random forest to classify historical earthquakes. It reached 93.6% accuracy and a tsunami F1 score of 0.92.
+- [**Image segmentation**](https://github.com/Abdullah-uz007/point-supervised-segmentation) used just 200 labeled pixels per image to train a U-Net. It reached 0.93 mean IoU on synthetic remote sensing images.
+- [**Multi-store sales dashboard**](https://github.com/Abdullah-uz007/multi-store-sales-dashboard) compares weekly sales across 45 stores and 81 departments in Power BI.
 
 </details>
 
 ## <img src="./assets/work.svg" height="36" alt="" align="absmiddle"> Work experience
 
-### <img src="./assets/opatrip.png" height="23" alt="" align="absmiddle"> Opatrip · AI automation engineer
+### <img src="./assets/opatrip.png" height="23" alt="" align="absmiddle"> Opatrip · AI Automation Engineer
 
-- **Invoicing.** Month-end processing across four booking marketplaces used to take about 15 days by hand. My 145-step n8n workflow brings that down to about **15 minutes of review**. A person approves the invoices before anything goes into QuickBooks Online.
-- **Marketing images.** I built a pipeline with Claude and Gemini that creates images, checks them against brand guidelines and files them. It saves the team **around 100 hours of photography a month**.
+*July – November 2026 · Freelance, remote*
 
-### <img src="./assets/star.svg" height="23" alt="" align="absmiddle"> Sukrat AI · Intern
+- **Invoicing.** I built a 145-step n8n workflow that combined bookings from four marketplaces. A reviewer could approve the invoices in one click before the workflow wrote them to QuickBooks Online.
+- **Image production.** I used Claude and Gemini to generate, check and file marketing images. The pipeline saved the team **about 100 hours of photography a month**.
 
-I worked on **NorthStar**, a sandbox for testing prompts. I fixed a bug that left the candidate card blank when a student profile was incomplete. I also restored the subject shortlist and improved how the sandbox handles missing JSON fields.
+<details>
+<summary>How I handled failures and duplicate invoices</summary>
+
+Both workflows ran on a schedule. I prevented overlapping runs, added retries and made repeated writes safe so a retry wouldn't create a second invoice. More than 87,000 offline checks caught over 20 defects in the invoicing workflow.
+
+</details>
+
+### <img src="./assets/database.svg" height="23" alt="" align="absmiddle"> Afkar Tech · AI Engineer
+
+*July – August 2026 · Remote*
+
+I built a risk management platform with **React, FastAPI and PostgreSQL**. Teams could investigate cases, monitor risk indicators and manage models from draft through deployment. I kept each organization's data separate and wrote SQL views to calculate risk indicators across roughly **8,700 payroll records from 60 employers**.
+
+### <img src="./assets/star.svg" height="23" alt="" align="absmiddle"> Sukrat AI · Product Development & AI Intern
+
+*May – July 2026 · Hybrid*
+
+I worked on Sukrat's AI study tutor and [**CSS NorthStar**](https://cssnorthstar.pk/), a tool for choosing exam subjects. In NorthStar's prompt sandbox, I fixed blank candidate cards and restored subject suggestions when student profiles had missing fields. I also helped test prompts and third-party API integrations.
 
 ## <img src="./assets/oss.svg" height="36" alt="" align="absmiddle"> Open source
 
 <img src="./assets/elara.png" width="26" alt="" align="absmiddle"> **[Project Elara](https://elaraproject.org/)** · Two merged contributions
 
-I translated the [website into Urdu](https://codeberg.org/elaraproject/website/pulls/45), including right-to-left layout and typography. I also wrote a [runnable NumPy tutorial](https://codeberg.org/elaraproject/elara-handbook/pulls/94) that trains a small neural network to approximate sin(πx).
+- [**Urdu localization**](https://codeberg.org/elaraproject/website/pulls/45) · I translated all 36 website pages and 33 interface strings, added right-to-left layouts and verified that every Urdu page built correctly.
+- [**Neural network tutorial**](https://codeberg.org/elaraproject/elara-handbook/pulls/94) · I wrote a runnable NumPy example that learns to approximate sin(πx) and verified that all 81 handbook pages built with code execution enabled.
 
 <img src="./assets/imagine.png" width="23" alt="" align="absmiddle"> **[ImagineArt](https://github.com/imagine-art/CreativeWorkshop-for-Agents/pulls?q=is%3Apr+author%3AAbdullah-uz007)** · Submitted pull requests
 
 I proposed two tools for CreativeWorkshop for Agents that [extract slides from a recorded talk](https://github.com/imagine-art/CreativeWorkshop-for-Agents/pull/1208) and [turn a table into a project timeline](https://github.com/imagine-art/CreativeWorkshop-for-Agents/pull/1209).
 
-## <img src="./assets/lab.svg" height="36" alt="" align="absmiddle"> University lab
+## <img src="./assets/lab.svg" height="36" alt="" align="absmiddle"> Education
 
-<img src="./assets/tool-flutter.svg" width="23" alt="" align="absmiddle"> **[RoutineMate](https://github.com/adotak/RoutineMate)** was my Flutter lab project. I added Cloud Firestore sync, weekly progress tracking and reminders for routines, deadlines and focus sessions.
+**B.Sc. Computer Science · UET Peshawar** · Expected 2028
+
+- **AI Co-Lead, Computer Cell Society** · October 2025 – November 2026. I co-organized project showcases and competitions where students demonstrated their work.
+- **University lab** · For [RoutineMate](https://github.com/adotak/RoutineMate), a Flutter app, I added Cloud Firestore sync, weekly progress tracking and reminders for routines, deadlines and focus sessions.
+
+**Certifications** · [Data Science & AI Bootcamp, atomcamp](https://credsverse.com/credentials/65756ccb-92bd-4b93-8bad-fdb540e14cb8) · [AI Fundamentals, Google via Coursera](https://www.coursera.org/account/accomplishments/verify/A1GKTBG16XOV)
 
 ## <img src="./assets/tools.svg" height="36" alt="" align="absmiddle"> Tools I use
 
@@ -87,7 +119,7 @@ I proposed two tools for CreativeWorkshop for Agents that [extract slides from a
   <a href="https://www.docker.com/"><img src="./assets/tool-docker.svg" alt="Docker" title="Docker" width="46"></a>
 </p>
 
-I also work with SQL, LangGraph, scikit-learn, TensorFlow and Power BI.
+I also work with SQL, LangGraph, scikit-learn, TensorFlow, XGBoost, React, Redis and Power BI.
 
 ---
 
