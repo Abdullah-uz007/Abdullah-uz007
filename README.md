@@ -49,7 +49,7 @@ Scan a QR code and pick up to three interests. You appear as a star on a live ma
 
 - [**Higgs boson classification**](https://github.com/Abdullah-uz007/higgs-boson-classification) compared a Keras neural network with XGBoost. The network reached 84.0% accuracy and a ROC AUC of 0.909.
 - [**Earthquake and tsunami classification**](https://github.com/Abdullah-uz007/earthquake-tsunami-detection) used a random forest to classify historical earthquakes. It reached 93.6% accuracy and a tsunami F1 score of 0.92.
-- [**Image segmentation**](https://github.com/Abdullah-uz007/point-supervised-segmentation) used just 200 labeled pixels per image to train a U-Net. It reached 0.93 mean IoU on synthetic remote sensing images.
+- [**Image segmentation**](https://github.com/Abdullah-uz007/point-supervised-segmentation) used at most 50 labeled pixels per image to train a U-Net. It reached 0.93 mean IoU on synthetic remote sensing images.
 - [**Multi-store sales dashboard**](https://github.com/Abdullah-uz007/multi-store-sales-dashboard) compares weekly sales across 45 stores and 81 departments in Power BI.
 
 </details>
