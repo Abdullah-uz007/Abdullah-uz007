@@ -22,27 +22,74 @@ I'm open to remote, freelance and contract roles in AI, machine learning and aut
 
 ## <img src="./assets/projects.svg" height="36" alt="" align="absmiddle"> Featured projects
 
+Each section shows one thing I can do: build fast, save a business time, solve everyday problems and measure results.
+
+### Build fast: a live app in 90 minutes
+
 <a href="https://github.com/Abdullah-uz007/constellation-builder-day"><img width="100%" src="./assets/constellation.svg" alt="Constellation. First place at Supabase Builder Day Peshawar. Built solo in 90 minutes."></a>
 
 [**Constellation**](https://github.com/Abdullah-uz007/constellation-builder-day) won **first place at Supabase Builder Day Peshawar**. I built it solo in 90 minutes to help people find teammates in a crowded room.
 
 Scan a QR code and pick up to three interests. You appear as a star on a live map, connected to people who share those interests. Tap a star for a conversation starter. [See how the map updates in real time](https://github.com/Abdullah-uz007/constellation-builder-day/blob/master/app/page.tsx).
 
+<br>
+
+---
+
+### Save time: automation for businesses
+
 <a href="https://github.com/Abdullah-uz007/n8n-automations"><img width="100%" src="./assets/automation.png" alt="Automating business bottlenecks. Days of work become one review. A pile of letters goes into a smiling machine and comes out as finished work."></a>
 
-[**Automating business bottlenecks**](https://github.com/Abdullah-uz007/n8n-automations): I take the slow, repetitive work that holds a business up and turn it into a quick review.
-
-- **Month-end invoicing:** days of copying and checking become **one run, a review and one click**. Nothing is billed until a person approves it.
-- **Catalogue photos:** I estimate about 20 minutes of handwork for each set. Now it takes **a two-minute look** at finished, sorted photos.
+[**Automating business bottlenecks**](https://github.com/Abdullah-uz007/n8n-automations): I find the slow, repetitive work that holds a business up and build automations that do it.
 
 <p>
-  <a href="https://github.com/Abdullah-uz007/nod"><img width="49%" src="./assets/nod.svg" alt="Nod, permission prompts for Claude Code and Codex"></a>
-  <a href="https://github.com/Abdullah-uz007/bijli-guard"><img width="49%" src="./assets/bijli.svg" alt="Bijli Guard, electricity alerts by SMS"></a>
+  <img width="49%" src="./assets/impact-invoicing.png" alt="Month-end invoicing: from 15 days to 15 minutes">
+  <img width="49%" src="./assets/impact-photos.png" alt="Catalogue photos: more than 2,000 made in one month">
 </p>
 
-- [**Nod**](https://github.com/Abdullah-uz007/nod) brings Claude Code and Codex permission requests to a floating card. I can read the command or diff and approve or deny it without switching windows.
-- [**Bijli Guard**](https://github.com/Abdullah-uz007/bijli-guard): SMS service built to warn families in Pakistan before they cross the 200-unit electricity limit. An AI assistant answers questions from the official rules and shows its source.
-- [**CodeHive**](https://github.com/Abdullah-uz007/codehive): LLM agents that write, test and repair small Python programs in a Docker sandbox. A test step raised the solve rate from 63% to 73% on 30 unseen tasks.
+**Month-end invoicing went from about 15 days to 15 minutes.** In one run, for four sales platforms, the automation:
+
+1. calculates all invoices of the month
+2. writes the monthly report
+3. lists the mistakes managers made in their records
+4. creates the invoices in QuickBooks after one approval
+
+**More than 2,000 catalogue photos in one month.** People needed about 20 minutes to make ten photos with Gemini. The automation makes, checks and files them on its own, day and night, which saves both time and money.
+
+<br>
+
+---
+
+### Solve everyday problems: two small tools
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/Abdullah-uz007/nod"><img width="100%" src="./assets/nod.svg" alt="Nod, permission prompts for Claude Code and Codex"></a>
+
+[**Nod**](https://github.com/Abdullah-uz007/nod) brings Claude Code and Codex permission requests to a floating card. I can read the command or diff and approve or deny it without switching windows.
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/Abdullah-uz007/bijli-guard"><img width="100%" src="./assets/bijli.svg" alt="Bijli Guard, electricity alerts by SMS"></a>
+
+[**Bijli Guard**](https://github.com/Abdullah-uz007/bijli-guard): SMS service built to warn families in Pakistan before they cross the 200-unit electricity limit. An AI assistant answers questions from the official rules and shows its source.
+
+</td>
+</tr>
+</table>
+
+<br>
+
+---
+
+### Measure results: AI agents that test their own work
+
+[**CodeHive**](https://github.com/Abdullah-uz007/codehive): LLM agents that write, test and repair small Python programs in a Docker sandbox. A test step raised the solve rate from 63% to 73% on 30 unseen tasks.
+
+---
 
 <details>
 <summary>More projects in AI, machine learning and data analysis</summary>
