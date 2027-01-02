@@ -89,6 +89,8 @@ Scan a QR code and pick up to three interests. You appear as a star on a live ma
 
 [**CodeHive**](https://github.com/Abdullah-uz007/codehive): LLM agents that write, test and repair small Python programs in a Docker sandbox. A test step raised the solve rate from 63% to 73% on 30 unseen tasks.
 
+---
+
 <details>
 <summary>More projects in AI, machine learning and data analysis</summary>
 
