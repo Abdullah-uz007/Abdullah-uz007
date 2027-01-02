@@ -35,15 +35,15 @@ Scan a QR code and pick up to three interests. You appear as a star on a live ma
 
 - [**Nod**](https://github.com/Abdullah-uz007/nod) brings Claude Code and Codex permission requests to a floating card. I can read the command or diff and approve or deny it without switching windows.
 - [**Bijli Guard**](https://github.com/Abdullah-uz007/bijli-guard): SMS service built to warn families in Pakistan before they cross the 200-unit electricity limit. An AI assistant answers questions from the official rules and shows its source.
+- [**CodeHive**](https://github.com/Abdullah-uz007/codehive): LLM agents that write, test and repair small Python programs in a Docker sandbox. A test step raised the solve rate from 63% to 73% on 30 unseen tasks.
 
 <details>
 <summary>More projects in AI, machine learning and data analysis</summary>
 
 **AI agents and retrieval**
 
-- [**Agentic Travel Planner**](https://github.com/Abdullah-uz007/agentic-travel-planner) combines live flight, hotel, weather and attraction data with a budget tool to plan a three-day trip.
+- [**Agentic Travel Planner**](https://github.com/Abdullah-uz007/agentic-travel-planner): Plans city trips from real travel guides. An AI agent changes plans on request, and code checks every plan.
 - [**Emotional Support AI**](https://github.com/Abdullah-uz007/emotional-support-ai-rag) is a FastAPI and Streamlit prototype that adjusts how many notes it retrieves from ChromaDB based on the emotion it detects in a message.
-- [**CodeHive**](https://github.com/Abdullah-uz007/codehive): LLM agents that write, test and repair small Python programs in a Docker sandbox. A test step raised the solve rate from 63% to 73% on 30 unseen tasks.
 
 **Machine learning and analytics**
 
