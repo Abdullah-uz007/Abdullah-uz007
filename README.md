@@ -38,9 +38,9 @@ Scan a QR code and pick up to three interests. You appear as a star on a live ma
 
 ### Save time: automation for businesses
 
-<a href="https://github.com/Abdullah-uz007/n8n-automations"><img width="100%" src="./assets/automation.png" alt="Automating business bottlenecks. Days of work become one review. A pile of letters goes into a smiling machine and comes out as finished work."></a>
+<img width="100%" src="./assets/automation.png" alt="Automating business bottlenecks. Days of work become one review. A pile of letters goes into a smiling machine and comes out as finished work.">
 
-[**Automating business bottlenecks**](https://github.com/Abdullah-uz007/n8n-automations): I find the slow, repetitive work that holds a business up and build automations that do it.
+**Automating business bottlenecks**: I find the slow, repetitive work that holds a business up and build automations that do it.
 
 <p>
   <img width="49%" src="./assets/impact-invoicing.png" alt="Month-end invoicing: from 15 days to 15 minutes">
