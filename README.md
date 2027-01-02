@@ -33,6 +33,7 @@ Scan a QR code and pick up to three interests. You appear as a star on a live ma
   <a href="https://github.com/Abdullah-uz007/bijli-guard"><img width="49%" src="./assets/bijli.svg" alt="Bijli Guard, electricity alerts by SMS"></a>
 </p>
 
+- [**n8n automations**](https://github.com/Abdullah-uz007/n8n-automations): Two n8n projects. Month Close turns payment emails into QuickBooks invoices after one approval, and Photo Line makes and checks catalogue photos.
 - [**Nod**](https://github.com/Abdullah-uz007/nod) brings Claude Code and Codex permission requests to a floating card. I can read the command or diff and approve or deny it without switching windows.
 - [**Bijli Guard**](https://github.com/Abdullah-uz007/bijli-guard): SMS service built to warn families in Pakistan before they cross the 200-unit electricity limit. An AI assistant answers questions from the official rules and shows its source.
 - [**CodeHive**](https://github.com/Abdullah-uz007/codehive): LLM agents that write, test and repair small Python programs in a Docker sandbox. A test step raised the solve rate from 63% to 73% on 30 unseen tasks.
