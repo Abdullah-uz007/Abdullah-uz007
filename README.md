@@ -28,12 +28,18 @@ I'm open to remote, freelance and contract roles in AI, machine learning and aut
 
 Scan a QR code and pick up to three interests. You appear as a star on a live map, connected to people who share those interests. Tap a star for a conversation starter. [See how the map updates in real time](https://github.com/Abdullah-uz007/constellation-builder-day/blob/master/app/page.tsx).
 
+<a href="https://github.com/Abdullah-uz007/n8n-automations"><img width="100%" src="./assets/automation.png" alt="Automating business bottlenecks. Days of work become one review. A pile of letters goes into a smiling machine and comes out as finished work."></a>
+
+[**Automating business bottlenecks**](https://github.com/Abdullah-uz007/n8n-automations): I take the slow, repetitive work that holds a business up and turn it into a quick review.
+
+- **Month-end invoicing:** days of copying and checking become **one run, a review and one click**. Nothing is billed until a person approves it.
+- **Catalogue photos:** I estimate about 20 minutes of handwork for each set. Now it takes **a two-minute look** at finished, sorted photos.
+
 <p>
   <a href="https://github.com/Abdullah-uz007/nod"><img width="49%" src="./assets/nod.svg" alt="Nod, permission prompts for Claude Code and Codex"></a>
   <a href="https://github.com/Abdullah-uz007/bijli-guard"><img width="49%" src="./assets/bijli.svg" alt="Bijli Guard, electricity alerts by SMS"></a>
 </p>
 
-- [**n8n automations**](https://github.com/Abdullah-uz007/n8n-automations): Two n8n projects. Month Close turns payment emails into QuickBooks invoices after one approval, and Photo Line makes and checks catalogue photos.
 - [**Nod**](https://github.com/Abdullah-uz007/nod) brings Claude Code and Codex permission requests to a floating card. I can read the command or diff and approve or deny it without switching windows.
 - [**Bijli Guard**](https://github.com/Abdullah-uz007/bijli-guard): SMS service built to warn families in Pakistan before they cross the 200-unit electricity limit. An AI assistant answers questions from the official rules and shows its source.
 - [**CodeHive**](https://github.com/Abdullah-uz007/codehive): LLM agents that write, test and repair small Python programs in a Docker sandbox. A test step raised the solve rate from 63% to 73% on 30 unseen tasks.
