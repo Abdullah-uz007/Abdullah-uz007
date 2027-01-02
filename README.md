@@ -7,7 +7,7 @@ I'm an **AI automation engineer** studying computer science at **UET Peshawar**.
 I'm open to remote, freelance and contract roles in AI, machine learning and automation.
 
 <p>
-  <a href="https://www.linkedin.com/in/abdullah-846687250/"><img src="./assets/linkedin.svg" height="40" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/abdullah-ai-engineer/"><img src="./assets/linkedin.svg" height="40" alt="LinkedIn"></a>
   <a href="mailto:abdullahuzair066@gmail.com"><img src="./assets/mail.svg" height="40" alt="Email Abdullah"></a>
   <a href="https://github.com/Abdullah-uz007?tab=repositories"><img src="./assets/repos.svg" height="40" alt="Repositories"></a>
 </p>
@@ -123,4 +123,4 @@ I also work with SQL, LangGraph, scikit-learn, TensorFlow, XGBoost, React, Redis
 
 ---
 
-**Have a workflow you'd like to automate?** [Email me](mailto:abdullahuzair066@gmail.com) or [connect on LinkedIn](https://www.linkedin.com/in/abdullah-846687250/).
+**Have a workflow you'd like to automate?** [Email me](mailto:abdullahuzair066@gmail.com) or [connect on LinkedIn](https://www.linkedin.com/in/abdullah-ai-engineer/).
